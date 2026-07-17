@@ -109,7 +109,10 @@ namespace MonitorLayoutTool
                 g.FillRectangle(bgBrush, uiRect);
                 g.DrawRectangle(Pens.Black, uiRect);
 
+                string info = $"{screen.Bounds.Width} x {screen.Bounds.Height}\n\n" +
+                              $"Drag Your Wallpaper Here";
 
+                g.DrawString(info, this.Font, Brushes.Black, uiRect, sf);
             }
         }
     }
